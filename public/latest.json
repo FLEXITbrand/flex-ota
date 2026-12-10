@@ -1,8 +1,8 @@
 {
-  "bundleId": "7018080c48282debd94422b0ce761fd4ea153d72",
+  "bundleId": "5533c379df9e38885668c7c1912bf6dcb80aec83",
   "artifactType": "zip",
-  "url": "https://flexitbrand.github.io/flex-ota/bundles/7018080c48282debd94422b0ce761fd4ea153d72.zip",
-  "checksum": "24e7164e8f81879d0731f0850af06daf8730d1da106f10b5b9e22e7b0772924e",
-  "signature": "c6HAqOO8+NQ38BiUl8eeiG++s6+0Q0C5RohyZSEfkcBMtvA+cBuQLPre4gwDkabUetmYYSBh2v7bN+r08BoGU6S9Yqv39P059Y+2WiZyon0o50X5zD91V6KDDAjqjEHUFk+tr+l/1XiOCHwzv+0xTfUMDGwT8Ip6w9OdS2wp7PuG0I0T4FQ0iFF2iKjgNmJWe796KPH7+ZTTUoB39EO2232KHsJcK51Aez3wNmxOObco77eJGMugN6Kgo2RwDto5Yz/j8IoGOGAR6/oqZ8qEeBV6wfDnh0IDriqxOvR9u9kkrfpLoHl7yz2hdRLi4K+NLNZmhzOYCLgt2BnUIoFEmg==",
-  "sourceCommit": "7018080c48282debd94422b0ce761fd4ea153d72"
+  "url": "https://flexitbrand.github.io/flex-ota/bundles/5533c379df9e38885668c7c1912bf6dcb80aec83.zip",
+  "checksum": "dca77ddf4d32db24b30ac58949d5f8161fba95f1b3ec7bed3885dba6eaf633eb",
+  "signature": "S1EoQtScPShquq5vFhJwFSmdSpQH8iHg45CWcoc8fptntwhuO0+MYhovUtThdaadSD8/WFz68W134Dm3DfiPA+HqKYr5irhMobYcUAJUXBnHy7ZOxFpMaKlODpkjBMWKCQ4sA7Jb04cj1N8I6tl1wLneNWpFVCxlvQHXUObodd+A9WHm7aABt4Io3Uq1H4ISRX86GeI/+G/dwmdPRC5sMj+6RNwZa5x3gl3+o2mwk43I7uc27jlhPhdwFHsHDpUykn26S1UXoIfqwecMkCyL63FYMFBEqqhM9KX00oEy5K381GlssNoYghae0JjX7bnyygnzKQHt7m0ANRlLtKk1VQ==",
+  "sourceCommit": "5533c379df9e38885668c7c1912bf6dcb80aec83"
 }
